@@ -20,7 +20,7 @@ The gradient of the scalar field is given by:
 
 And the Laplacian is:
 ```math
-\nabla^2 F(\mathbf{r}) = \sum_j F_j V_j \nabla^2 W(\mathbf{r_i} - \mathbf{r_j}, h)```
+\nabla^2 F(\mathbf{r}) = \sum_j F_j V_j \nabla^2 W(\mathbf{r_i} - \mathbf{r_j}, h)
 ```
 The main idea of this project is to simulate fluid behaviour in the 2-dimensional space using \acrshort{sph} method. This method works by dividing the fluid into a set of discrete moving elements, referred to as particles. Each particle has such parameters: mass, position, velocity, density, viscosity and pressure. Firstly we have to set the mass of our particles, which will remain unchanged till the end of the simulation. Then we calculate and update their parameters based on the conditions at the moment using smoothing kernels.
 
